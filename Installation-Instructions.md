@@ -11,7 +11,7 @@
 
 1. Make sure MySql is installed. (We use version `5.6.33`)
 2. Create a new database for scke data with `create database scke`
-2. Create the necessary tables. See table configuration notes in [database_management.py](https://github.com/hclent/Webdev-for-bioNLP-lit-tool/blob/master/flask/database_management.py#L583) for instructions.
+2. Create the necessary tables. See table configuration notes in [database_management.py](https://github.com/hclent/Webdev-for-bioNLP-lit-tool/blob/master/flask/database_management.py#L579) for instructions.
 
 **Step 2: Install Java**
 
@@ -41,7 +41,7 @@ The files in the Discovery Environment that you will need are:
 * The py-processors  BioNLP Server jar, `processors-server.jar`
     * Move this file to `~/anaconda3/envs/scke/lib/python3.4/site-packages/processors`!!!
     * This jar is used to annotate the texts. It is initialized to use 10G of memory but you can increase by editing [this line of multi_preprocess.py](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/multi_preprocess.py#L30).
-    * If you you are running SCKE with either large documents or on a large amount of documents 10G will not be enough memory for the jar file! We give SCKE 100G of memory to run it in production. If you experience problems, try bumpting the memory up to 25G, 50G, or more.
+    * If you you are running SCKE with either large documents or on a large amount of documents 10G will not be enough memory for the jar file! We give SCKE 100G of memory to run it in production. If you experience problems, try increasing the memory to 25G, 50G, or more.
 * Our trained `FastText` word vectors file, `scke_lower.vec`
 
 Appart from the Discovery Environment, we also make use of `nltk`'s stopwords. You can download these easily by entering the python shell and
