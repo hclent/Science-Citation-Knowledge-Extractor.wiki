@@ -44,13 +44,13 @@ The files in the Discovery Environment that you will need are:
     * If you you are running SCKE with either large documents or on a large amount of documents 10G will not be enough memory for the jar file! We give SCKE 100G of memory to run it in production. If you experience problems, try increasing the memory to 25G, 50G, or more.
 * Our trained `FastText` word vectors file, `scke_lower.vec`
 
-Appart from the Discovery Environment, we also make use of `nltk`'s stopwords. You can download these easily by entering the python shell and
+We also make use of `nltk`'s stopwords. You can download these easily by entering the python shell and
 
 ```
 import nltk
 nltk.download()
 ```
-A GUI will come up. Type `d stopwords`, download the stopwords, then `q` to quit and `exit()`.
+Type `d stopwords`, download the stopwords, then `q` to quit and `exit()`.
 
 **Step 6: Setting up Python**
 
@@ -88,7 +88,7 @@ Once you have accomplished steps 1-8, you are almost ready to run SCKE!
 
 It takes a few minutes to start up since it must establish a connection with our `processors-server.jar` and load the `scke_lower.vec` file. You can `tail -F .app.py` to watch the log file go.
 
-To view the website go to either `0.0.0.0:5000\home` if you are running it locally or if you are running this on a vm go to `<THE_IP_ADDRESS>:5000/home`
+To view the website go to either `0.0.0.0:5000/home` if you are running it locally or if you are running this on a vm go to `<THE_IP_ADDRESS>:5000/home`
 
 **Debugging?**
 
