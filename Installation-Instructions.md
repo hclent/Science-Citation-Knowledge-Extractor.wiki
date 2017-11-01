@@ -31,12 +31,9 @@ A lot of the Javascript is already provided in the repo, but there are still a f
 
 **Step 5: Download the supplementary files (You need these!)**
 
-These supplementary files are stored on CyVerse's [Discovery Environment](http://www.cyverse.org/discovery-environment)
+These supplementary files are stored on CyVerse's [Data Commons](http://datacommons.cyverse.org/browse/iplant/home/shared/commons_repo/curated/scke)
 
-1. Install [iCommands](https://pods.iplantcollaborative.org/wiki/display/DS/Using+iCommands)
-2. (more instructions to come  ....)
-
-The files in the Discovery Environment that you will need are:
+The files in the Data Commons that you will need are:
 
 * The py-processors  BioNLP Server jar, `processors-server.jar`
     * Move this file to `~/anaconda3/envs/scke/lib/python3.4/site-packages/processors`!!!
