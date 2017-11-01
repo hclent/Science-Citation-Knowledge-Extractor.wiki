@@ -69,12 +69,7 @@ In order to set up the site, you will need the same Python environment that the 
 Once you have accomplished steps 1-8, you are almost ready to run SCKE!
 
 1. Make sure your conda environment is active (`source activate scke`)
-2. Modify [this line of app.py](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/app.py#L1110).
-    * Comment out the line with `run_simple`
-        * `run_simple` is for running the app with Apache and uwsgi
-    * Uncomment the line below it, with `app.run()`
-3. Navigate to the `flask` directory of the repository (`cd flask`)
-4. Run `python app.py`
+2. Run `python app.py`
 
 It takes a few minutes to start up since it must establish a connection with our `processors-server.jar` and load the `scke_lower.vec` file. You can `tail -F .app.py` to watch the log file go.
 
