@@ -65,16 +65,9 @@ In order to set up the site, you will need the same Python environment that the 
 
 1. Next you will need to create a config file, that tells the files in the app where to look for the database and cached data, etc. For complete instructions, please see the example `configExample.cfg`.
 2. Make sure that [this line of](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/configapp.py#L7)`configapp.py` is pointing to the correct location of your config file!
-    * NB: Also while you're updating this, [the line above it](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/configapp.py#L6) should also be pointing to the `static` directory.
+    * NB: Also while you're updating this, [the line above it](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/configapp.py#L6) should also be pointing to the `static` directory. Since this is where the `app` is initialized, it can't use the config file yet.
 
-**Step 8: Add your credentials for Entrez**
-
-Entrez is the API for accessing PubMed(Central). We use Entrez as part of the Biopython package to scrape the citations. You should always tell Entrez who you are.
-
-1. Simply edit [this line of Entrez_IR.py](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/Entrez_IR.py#L17) with your email.
-
-
-**Step 9: Run SCKE**
+**Step 8: Run SCKE**
 
 Once you have accomplished steps 1-8, you are almost ready to run SCKE!
 
