@@ -31,7 +31,7 @@ A lot of the Javascript is already provided in the repo, but there are still a f
 
 **Step 5: Download the supplementary files (You need these!)**
 
-These supplementary files are stored on CyVerse's [Data Commons](http://datacommons.cyverse.org/browse/iplant/home/shared/commons_repo/curated/scke)
+These supplementary files are stored on CyVerse's [Data Commons](http://datacommons.cyverse.org/browse/iplant/home/shared/commons_repo/curated/Lent_SCKE_Nov2017)
 
 The files in the Data Commons that you will need are:
 
