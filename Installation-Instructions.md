@@ -39,6 +39,7 @@ The files in the Data Commons that you will need are:
     * Move this file to `~/anaconda3/envs/scke/lib/python3.4/site-packages/processors`!!!
     * This jar is used to annotate the texts. It is initialized to use 10G of memory but you can increase by editing [this line of multi_preprocess.py](https://github.com/hclent/Science-Citation-Knowledge-Extractor/blob/master/flask/multi_preprocess.py#L30).
     * If you you are running SCKE with either large documents or on a large amount of documents 10G will not be enough memory for the jar file! We give SCKE 100G of memory to run it in production. If you experience problems, try increasing the memory to 25G, 50G, or more.
+    * **IF YOU SEE THE ERROR:** `'NoneType' object has no attribute 'to_JSON'`, **YOU NEED TO INCREASE THE MEMORY**. This error indicates that the annotation process has failed to annotate the data and produce json. 
 * Our trained `FastText` word vectors file, `scke_lower.vec`
 
 We also make use of `nltk`'s stopwords. You can download these easily by entering the python shell and
