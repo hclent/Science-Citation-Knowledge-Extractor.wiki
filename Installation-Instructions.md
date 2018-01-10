@@ -74,7 +74,7 @@ Once you have accomplished steps 1-8, you are almost ready to run SCKE!
 
 It takes a few minutes to start up since it must establish a connection with our `processors-server.jar` and load the `scke_lower.vec` file. You can `tail -F .app.py` to watch the log file go.
 
-To view the website go to either `0.0.0.0:5000/home` if you are running it locally or if you are running this on a vm go to `<THE_IP_ADDRESS>:5000/home`
+To view the website go to either `0.0.0.0:5000/` if you are running it locally or if you are running this on a vm go to `<THE_IP_ADDRESS>:5000/`
 
 **Debugging?**
 
